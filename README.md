@@ -1,33 +1,28 @@
-# FoodExpress - Full Stack Food Delivery Web Application
+# 🍔 FoodExpress
 
-## Overview
+A full-stack Food Delivery Web Application built using React, Django, and MongoDB.
 
-FoodExpress is a full-stack food delivery web application developed using React, Django, and MongoDB. It allows users to browse food items, search for dishes, add items to the cart, place orders, and submit reviews through a clean and responsive interface.
+## 📌 Features
 
----
-
-## Features
-
-- User Registration and Login
+- User Registration & Login
 - Browse Food Menu
 - Search Food Items
-- Category-wise Food Filtering
 - Add to Cart
 - Place Orders
+- Order Management
 - Customer Reviews
-- Responsive User Interface
-- Django REST API
-- MongoDB Database Integration
+- Responsive Design
+- Admin Dashboard
 
 ---
 
-## Technologies Used
+## 🛠 Tech Stack
 
 ### Frontend
 - React
+- JavaScript
 - HTML
 - CSS
-- JavaScript
 
 ### Backend
 - Django
@@ -36,36 +31,84 @@ FoodExpress is a full-stack food delivery web application developed using React,
 ### Database
 - MongoDB
 
-### Tools
-- Git
-- GitHub
-- VS Code
+---
+
+## 📸 Project Screenshots
+
+### 🏠 Home Page
+
+![Home](home.page.png)
+
+### 🍽 Menu Page
+
+![Menu](menu.page.png)
+
+### 🛒 Cart Page
+
+![Cart](cart.page.png)
+
+### ⭐ Reviews
+
+![Reviews](review.page.png)
+
+### 🔐 Login Page
+
+![Login](login.page.png)
+
+### 👨‍💼 Admin Dashboard
+
+![Admin](admin.page.png)
 
 ---
 
-## Project Structure
+## 🚀 Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/bhavanamathapati233-cmd/FoodExpress.git
+```
+
+### Frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+### Backend
+
+```bash
+cd backend
+pip install -r requirements.txt
+python manage.py runserver
+```
+
+---
+
+## 📂 Project Structure
 
 ```
 FoodExpress
 │
 ├── frontend
 ├── backend
-└── README.md
+├── README.md
 ```
 
 ---
 
-## Future Improvements
-
-- Online Payment Integration
-- Order Tracking
-- Admin Dashboard Enhancements
-- Email Notifications
-
----
-
-## Author
+## 👩‍💻 Author
 
 **Bhavana Mathpati**
 
-Aspiring Data Analyst and Full Stack Developer
+GitHub:
+https://github.com/bhavanamathapati233-cmd
+
+LinkedIn:
+(Add your LinkedIn profile)
+
+---
+
+⭐ If you like this project, consider giving it a star.
